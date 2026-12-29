@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="main_talk_screen">
+  <title>Main Talk Screen</title>
+  <shortdesc>The main screen of the application, where you interact with the other users.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <indexterm>ui<indexterm>main talk
+          screen</indexterm></indexterm>
+      </keywords>
+    </metadata>
+  </prolog>
+  <body>
+    <fig>
+      <title>The Talk Dialog</title>
+      <image href="../images/chat_screen.png" width="600px">
+        <alt>The Main Talk Screen</alt>
+      </image>
+    </fig>
+    <p>Once you have entered one of the talks, you will see the users that participate. Each of them is
+      represented by a small circle, arranged around a discussion table.</p>
+    <p>The messages are colored in the color assigned to each user, and arranged in callouts.
+      For instance the messages from <uicontrol>JD</uicontrol> appear like this:</p>
+    <image href="../images/chat_callout.png" width="288px">
+      <alt>A blue callout with a message from John Doe, sent at 14:02.</alt>
+    </image>
+    <p>To enter a message:<ol>
+        <li>Click into the text field from the bottom of the dialog</li>
+        <li>Type your message.</li>
+        <li>Press the <uicontrol>Send</uicontrol> button.</li>
+      </ol></p>
+    <p>To terminate a discussion, press the <uicontrol>Leave</uicontrol> button. The remaining users
+      will be notified of you leaving the discussion.</p>
+  </body>
+</topic>

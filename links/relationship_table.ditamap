@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map>
+ <title>Relationship table</title>
+ <!-- Each row links every topic in a cell to every topic in the other cells of that row.
+      A "family" cell also links its topics to each other. -->
+ <reltable>
+  <relrow>
+   <relcell>
+    <topicref href="../topics/installation.dita"/>
+   </relcell>
+   <relcell collection-type="family">
+    <topicref href="../tasks/installation_on_windows.dita"/>
+    <topicref href="../tasks/installation_on_mac.dita"/>
+    <topicref href="../tasks/installation_on_linux.dita"/>
+   </relcell>
+   <relcell>
+    <topicref href="../topics/system_requirements.dita"/>
+    <topicref href="../topics/troubleshooting.dita"/>
+   </relcell>
+  </relrow>
+  <relrow>
+   <relcell>
+    <topicref href="../topics/getting_started.dita"/>
+   </relcell>
+   <relcell>
+    <topicref href="../tasks/account_management.dita"/>
+   </relcell>
+   <relcell>
+    <topicref href="../topics/keyboard_shortcuts.dita"/>
+    <topicref href="../topics/settings.dita"/>
+   </relcell>
+  </relrow>
+  <!-- Managing Users is administrator-only: the User guide filters it out, and this link with it. -->
+  <relrow>
+   <relcell>
+    <topicref href="../tasks/account_management.dita"/>
+   </relcell>
+   <relcell>
+    <topicref href="../tasks/user_management.dita"/>
+   </relcell>
+  </relrow>
+ </reltable>
+</map>
