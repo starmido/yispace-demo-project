@@ -1,6 +1,6 @@
 # CircleChatDemo®
 
-Chat App User & Admin Guide — a sample DITA documentation project
+Chat App User & Admin Guide — a sample DITA documentation project 123
 
 ## 📖 About This Project
 
